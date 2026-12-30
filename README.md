@@ -8,9 +8,8 @@ Purāṇa at the end (4).
 the 26 misprints in `proofreading/decisions-BH1.tsv`; none of the house
 conventions (avagraha, words written apart, class nasal, pāda breaks) has been applied. The books have not been compiled.
 
-- `source/`: the text decoded from the PDFs' own font encoding (not OCR), made with `helper-scripts/` of `lipi-drishti` (its branch
-  `gitapress-text` records the method and the PDFs' checksums). It differs from the copy on that branch in 40 lines, where the decoder read a dot
-  that the page does not show (किञ्चिंत् for किञ्चित्).
+- `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from `lipi-drishti`, branch
+  `gitapress-text`, where the method and the PDFs' checksums are recorded.
 - `scripts/cut.py`: turns `source/` into `TeX/`, `skandhas.tex` and `REPORT.md`; its header says what it does. It checks that every
   letter of the source is either in `TeX/` or in a line listed in the report. **It overwrites `TeX/`: do not run it again, since
   `TeX/` now holds proofreading corrections.**
