@@ -1,0 +1,6 @@
+# file (1 = bhagavatam-1-8, 2 = bhagavatam-9-12)	line	source	set as	why
+1	2944	॥२४१	॥२४	number: a stray digit after 1-16-24
+1	15536	सुराः४६	सुराः॥४६	the print's ॥ before the number is missing (6-4-46)
+1	4393	प्रपितामहम्।१	प्रपितामहम्।	a footnote number (2-9-42)
+1	5694	स्मृतः।५	स्मृतः।	a repeated verse number (3-11-5)
+1	21064	विभूषणायुधै—	विभूषणायुधै-	a dash for the hyphen at the end of the pāda (8-18-12)
