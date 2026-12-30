@@ -7,8 +7,9 @@ Purāṇa at the end (4).
 **State (2026-12-30): cut from the decoded text, not yet proofread.** The words and spellings are the print's; none of the house
 conventions (avagraha, words written apart, class nasal, pāda breaks) has been applied. The books have not been compiled.
 
-- `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from `lipi-drishti`, branch
-  `gitapress-text`, where the method and the PDFs' checksums are recorded.
+- `source/`: the text decoded from the PDFs' own font encoding (not OCR), made with `helper-scripts/` of `lipi-drishti` (its branch
+  `gitapress-text` records the method and the PDFs' checksums). It differs from the copy on that branch in 40 lines, where the decoder read a dot
+  that the page does not show (किञ्चिंत् for किञ्चित्).
 - `scripts/cut.py`: turns `source/` into `TeX/`, `skandhas.tex` and `REPORT.md`; its header says what it does. It checks that every
   letter of the source is either in `TeX/` or in a line listed in the report. **It overwrites `TeX/`: do not run it once
   proofreading has begun there.**
@@ -21,5 +22,10 @@ Each verse ends with a comment `%skandha-adhyaya-verse` (`M1`, `M2` for the Māh
 skandha 5, is `\gadyam{…}` (defined in `preamble.tex`), one numbered passage each. The headings give only the adhyāya's number: the print's own titles are in
 Hindi, and none has been made up here.
 
-About 230 verses do not have the regular number of syllables. Most are the Bhāgavata's own irregular verses; a few are misprints
-for the proofreading to find (अथर्वाङ्गिगरसाम् 1-4-22, पशून 1-18-44).
+About 230 verses do not have the regular number of syllables. They have not been gone through: some are misprints
+(अथर्वाङ्गिगरसाम् 1-4-22, पशून 1-18-44), and the Bhāgavata also has irregular verses of its own.
+
+- `proofreading/BH1-candidates.tsv`: 40 likely misprints, 27 of them sure, none applied. They come from comparing the twelve skandhas verse by verse
+  with GRETIL's text (Ulrich Stiehl): about 11,200 of the 14,099 verses and prose passages are the same in both, spacing, avagraha and nasals apart.
+  Only the differences where the Gita Press reading looked odd (rare letters, wrong syllable count) have been read; the others,
+  and the two Māhātmyas, which GRETIL does not have, are still to do. A handful were looked at on the page.
