@@ -5,7 +5,7 @@ adhyāya, with the two Māhātmyas the print gives with it: from the Padma Purā
 Purāṇa at the end (4).
 
 **State (2026-12-30): cut from the decoded text; proofreading has begun.** The words and spellings are the print's except for
-the 27 corrections in `proofreading/decisions-BH1.tsv`; none of the house
+the 29 corrections in `proofreading/decisions-BH1.tsv`; none of the house
 conventions (avagraha, words written apart, class nasal, pāda breaks) has been applied. The books have not been compiled.
 
 - `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from `lipi-drishti`, branch
@@ -25,7 +25,7 @@ Hindi, and none has been made up here.
 About 230 verses do not have the regular number of syllables. They have not been gone through: some are misprints
 (अथर्वाङ्गिगरसाम् 1-4-22, पशून 1-18-44), and the Bhāgavata also has irregular verses of its own.
 
-- `proofreading/BH1-candidates.tsv`: 40 likely misprints, 26 of them sure and applied (`decisions-BH1.tsv`, with `scripts/apply.py`), 14 waiting for a decision. They come from comparing the twelve skandhas verse by verse
+- `proofreading/BH1-candidates.tsv`: 40 likely misprints, 26 of them sure and applied (`decisions-BH1.tsv`, with `scripts/apply.py`), 14 decided by Karthik on 2026-12-31: 2 corrected, 12 kept as printed (`kept-BH1.tsv`). They come from comparing the twelve skandhas verse by verse
   with GRETIL's text (Ulrich Stiehl): about 11,200 of the 14,099 verses and prose passages are the same in both, spacing, avagraha and nasals apart.
   Only the differences where the Gita Press reading looked odd (rare letters, wrong syllable count) have been read; the others,
   and the two Māhātmyas, which GRETIL does not have, are still to do. A handful were looked at on the page.
