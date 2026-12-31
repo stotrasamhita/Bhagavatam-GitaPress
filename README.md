@@ -5,7 +5,7 @@ adhyāya, with the two Māhātmyas the print gives with it: from the Padma Purā
 Purāṇa at the end (4).
 
 **State (2026-12-30): cut from the decoded text; proofreading has begun.** The words and spellings are the print's except for
-the 36 corrections in `proofreading/decisions-BH1.tsv`; none of the house
+the 44 corrections in `proofreading/decisions-BH1.tsv`; none of the house
 conventions (avagraha, words written apart, class nasal, pāda breaks) has been applied. The books have not been compiled.
 
 - `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from `lipi-drishti`, branch
