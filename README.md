@@ -5,11 +5,12 @@ adhyāya, with the two Māhātmyas the print gives with it: from the Padma Purā
 Purāṇa at the end (4).
 
 **State (2026-12-30): cut from the decoded text; proofreading has begun.** The words and spellings are the print's except for
-the 32 corrections in `proofreading/decisions-BH1.tsv`; none of the house
+the 30 corrections in `proofreading/decisions-BH1.tsv`; none of the house
 conventions (avagraha, words written apart, class nasal, pāda breaks) has been applied. The books have not been compiled.
 
 - `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from `lipi-drishti`, branch
-  `gitapress-text`, where the method and the PDFs' checksums are recorded.
+  `gitapress-text`, where the method and the PDFs' checksums are recorded. Decoded again on 2026-12-31: 382 lines have a word space
+  that the first decoding lost (मुख्यैः परिसेवितं); the same spaces were put into `TeX/`.
 - `scripts/cut.py`: turns `source/` into `TeX/`, `skandhas.tex` and `REPORT.md`; its header says what it does. It checks that every
   letter of the source is either in `TeX/` or in a line listed in the report. **It overwrites `TeX/`: do not run it again, since
   `TeX/` now holds proofreading corrections.**
